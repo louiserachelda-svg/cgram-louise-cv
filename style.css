@@ -160,4 +160,30 @@ footer {
 }
 button:hover {
   background-color: #2a5a8a;
+}💖 NOUVELLES COULEURS BLEU + ROSE 💙
+
+/* fond */
+body {
+  background: #fff5f8 !important;
+}
+
+/* ton nom en haut */
+h1 {
+  color: #1a3a8f !important;
+}
+
+/* les petits titres bleu */
+h2, h3 {
+  color: #1a3a8f !important;
+  border-bottom: 2px solid #ff5da2 !important;
+}
+
+/* les liens et boutons rose */
+a, button {
+  color: #ff5da2 !important;
+}
+
+/* les petits points roses */
+li::marker {
+  color: #ff5da2 !important;
 }
